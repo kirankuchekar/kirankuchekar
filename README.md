@@ -4,7 +4,7 @@
 
 I trained as a dentist (BDS), then spent six years in clinical operations, dental insurance claims and analytics across India, Canada and the U.S. I hold an MS in Health Data Analytics from the University of North Texas (GPA 4.0) and work in SQL, Python, Power BI and Tableau.
 
-**[Portfolio](https://kiran-portfolio.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kirankuchekar)** &nbsp;·&nbsp; **[Email](mailto:kirankuchekar0@gmail.com)**
+**[Portfolio](https://kirankuchekar.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/kirankuchekar)** &nbsp;·&nbsp; **[Email](mailto:kirankuchekar0@gmail.com)**
 
 ---
 
@@ -16,7 +16,7 @@ I trained as a dentist (BDS), then spent six years in clinical operations, denta
 | [American Red Cross storm analysis](https://github.com/kirankuchekar/redcross-storm-analysis) | Where should disaster relief be pre-positioned? | GCP, BigQuery, Spark, Hive | 2.9M NOAA records; Spark 19% faster than Hive on average |
 | [Sentiment analysis of product reviews](https://github.com/kirankuchekar/Sentiment-Analysis-of-Product-Reviews-for-E-commerce) | Can review text flag unhappy customers? | Python, scikit-learn, NLTK | 568,454 reviews; Logistic Regression 87.9% accuracy, 71% negative recall |
 
-[Live interactive heart disease dashboard](https://kiran-portfolio.vercel.app/heart-disease.html)
+[Live interactive heart disease dashboard](https://kirankuchekar.vercel.app/heart-disease.html)
 
 ## Experience highlights
 
